@@ -1,0 +1,65 @@
+:root {
+  --navy: #0f172a;
+  --ocean: #0284c7;
+  --sand: #f8fafc;
+}
+
+body {
+  background-color: var(--sand);
+  color: #1e293b;
+}
+
+.bg-navy {
+  background-color: var(--navy) !important;
+}
+
+.hero-section {
+  background:
+    linear-gradient(120deg, rgba(15, 23, 42, 0.84), rgba(2, 132, 199, 0.62)),
+    url('https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  min-height: 440px;
+}
+
+.destination-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background: #fff;
+}
+
+.destination-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.1);
+}
+
+.destination-img {
+  height: 210px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.detail-hero-img {
+  height: 390px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.category-pill {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.stat-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+.booking-box {
+  position: sticky;
+  top: 84px;
+}
